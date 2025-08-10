@@ -1,0 +1,26 @@
+.root {
+  width: 100%;
+  height: 100vh;
+  background: #22333b;
+}
+.nav_items {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+}
+.nav_item {
+  width: 100%;
+  height: fit-content;
+  color: #e6e4d8;
+  text-align: center;
+  padding: 1rem 0;
+  border-bottom: 2px solid #e6e4d8;
+  border-top: 2px solid #e6e4d8;
+  transition: 0.2s;
+}
+.nav_item:hover {
+  background: #8c6d51;
+  font-size: 1.2rem;
+}

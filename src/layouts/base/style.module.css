@@ -1,0 +1,19 @@
+.root {
+  max-width: 1920px;
+  width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-areas:
+    "h h h h h h"
+    "n n p p p p";
+  grid-template-columns: auto 180px min(700px, 100%) auto;
+}
+:global(header) {
+  grid-area: h;
+}
+:global(nav) {
+  grid-area: n;
+}
+:global(main) {
+  grid-area: p;
+}
